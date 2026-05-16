@@ -150,7 +150,7 @@ overflow: hidden;
 }
 
 .page2 {
-  min-height: 100vh;
+  min-height: 120vh;
   width: 100%;
   padding: 2vw 5vw;
   border-bottom: 1px solid #ffffff;
@@ -165,25 +165,28 @@ overflow: hidden;
   color: #111;
   text-transform: capitalize;
   font-family: "Bruno Ace SC", sans-serif;
+  padding-bottom: 2vh;
+  border-bottom:1px solid #111;
 }
 
 .page2-container {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  height: 60vh;
+  height: 100vh;
   width: 100%;
 }
 
 .page2-left {
   width: 46%;
-  font-size: 3rem;
+  font-size: 3vw;
 
   h2 {
     color: #111;
-    line-height: 4vw;
+    line-height: 5.2vw;
     font-weight: 400;
     font-family: "Oswald", sans-serif !important;
+    padding-top: 2vw;
   }
 }
 
@@ -231,6 +234,7 @@ overflow: hidden;
   font-weight: 700;
   margin-left: 6rem;
   font-family: "Oswald", sans-serif !important;
+  margin-bottom: 2vh;
 }
 
 .page3-part1 {
@@ -306,10 +310,12 @@ overflow: hidden;
 
 .hidden-head {
   display: none;
+  color:#000;
 }
 
 .elem:hover .hidden-head {
   display: block;
+  color:#ffff;
 }
 
 
@@ -464,7 +470,6 @@ h1::after {
 }
 
 .footer-top {
-  max-width: 68rem;
   margin-bottom: 5rem;
 }
 
@@ -476,11 +481,24 @@ h1::after {
   margin-bottom: 1.5rem;
 }
 
-.footer-top h2 {
+
+.footerabout{
+  display:flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10vw;
+}
+
+.footerabout h2 {
   font-size: clamp(2.5rem, 5vw, 5.5rem);
   line-height: 1.02;
   font-family: "Bruno Ace SC", sans-serif;
-  max-width: 60rem;
+  width: 70%;
+}
+
+.footerabout img{
+  height:20vw;
+  width: 30%;
 }
 
 .footer-grid {
@@ -544,7 +562,464 @@ h1::after {
     font-size: clamp(2rem, 11vw, 4rem);
   }
 
+  .footerabout {
+    gap: 2rem;
+  }
+
+  .footerabout h2 {
+    width: 65%;
+  }
+
+  .footerabout img {
+    width: 25%;
+    height: auto;
+  }
+
   .footer-bottom {
     flex-direction: column;
+  }
+}
+
+@media (max-width: 1024px) {
+  html,
+  body {
+    overflow-x: hidden;
+  }
+
+  nav {
+    height: 4.5rem;
+    padding: 1.1rem 5vw;
+  }
+
+  nav img {
+    height: 2.4rem;
+  }
+
+  #nav-menu {
+    gap: 0.75rem;
+    font-size: 0.9rem;
+  }
+
+  #nav-menu h4 {
+    padding: 0.25rem 0.75rem;
+    letter-spacing: 1px;
+  }
+
+  .nav-shape {
+    height: 1.45rem;
+    width: 1.45rem;
+  }
+
+  .page1 {
+    min-height: auto;
+    padding: 6rem 5vw 4rem;
+  }
+
+  .page1 h1 {
+    font-size: 4.8rem;
+    line-height: 1.05;
+  }
+
+  .page1 h2 {
+    font-size: 2.65rem;
+    line-height: 1.15;
+    margin-bottom: 4rem;
+  }
+
+  .page1 video {
+    margin-top: 2rem;
+    border-radius: 2rem;
+  }
+
+  .page2 {
+    min-height: auto;
+    padding: 7rem 5vw;
+  }
+
+  .page2 h1 {
+    font-size: 3.5rem;
+    line-height: 1.08;
+  }
+
+  .page2-container {
+    height: auto;
+    gap: 3rem;
+    align-items: flex-start;
+  }
+
+  .page2-left {
+    width: 56%;
+    font-size: 1rem;
+  }
+
+  .page2-left h2 {
+    font-size: 2.2rem;
+    line-height: 1.18;
+  }
+
+  .page2-right {
+    width: 36%;
+  }
+
+  .page2-right p {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    padding-bottom: 2rem;
+  }
+
+  .page2-right button {
+    font-size: 1.05rem;
+    padding: 0.85rem 1.5rem;
+  }
+
+  .page3 {
+    min-height: auto;
+    padding: 7rem 5vw 4rem;
+  }
+
+  .page3 h1 {
+    font-size: 4.25rem;
+    margin-left: 0;
+    line-height: 1;
+  }
+
+  .page3-part1 {
+    gap: 2rem;
+    align-items: flex-start;
+  }
+
+  .page3-part1 img {
+    width: 47%;
+    height: 52vh;
+    margin-top: 9rem;
+  }
+
+  .page3-part1 video {
+    width: 47%;
+    margin-top: -10rem;
+  }
+
+  .page4 {
+    min-height: auto;
+    padding: 8rem 5vw 6rem;
+  }
+
+  .textdiv {
+    height: 12rem;
+  }
+
+  .textdiv h1 {
+    font-size: 3.35rem;
+  }
+
+  .elem img:nth-child(1),
+  .elem img:nth-child(3) {
+    width: 14rem;
+  }
+
+  .elem img:nth-child(1) {
+    left: 0;
+  }
+
+  .elem img:nth-child(3) {
+    right: 0;
+  }
+
+  .page5 {
+    min-height: auto;
+    padding: 7rem 5vw;
+  }
+
+  .page5 h1 {
+    font-size: 3rem;
+    letter-spacing: 0;
+    padding-right: 0;
+  }
+
+  .box {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .box h3 {
+    font-size: 2.15rem;
+  }
+
+  .box h4 {
+    font-size: 1.35rem;
+  }
+
+  .footerabout {
+    gap: 4rem;
+  }
+
+  .footerabout h2 {
+    width: 68%;
+  }
+
+  .footerabout img {
+    width: 26%;
+    height: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  nav {
+    height: 4rem;
+    padding: 0.9rem 4.5vw;
+  }
+
+  nav img {
+    height: 2rem;
+  }
+
+  #nav-menu {
+    gap: 0.45rem;
+    font-size: 0.72rem;
+  }
+
+  #nav-menu h4 {
+    padding: 0.2rem 0.45rem;
+    letter-spacing: 0.5px;
+  }
+
+  .nav-shape {
+    height: 1.15rem;
+    width: 1.15rem;
+  }
+
+  .page1 {
+    padding: 5.5rem 4.5vw 3.5rem;
+  }
+
+  .page1 h1 {
+    font-size: .5rem;
+  }
+
+  .page1 h2 {
+    
+    font-size: 1.95rem;
+    margin: 0 0 2.5rem;
+  }
+
+  .page1 video {
+    border-radius: 1.35rem;
+  }
+
+  .page2 {
+    padding: 5.5rem 4.5vw;
+  }
+
+  .page2 h1 {
+    font-size: 2.3rem;
+  }
+
+  .page2-container {
+    flex-direction: column;
+    gap: 2.5rem;
+  }
+
+  .page2-left,
+  .page2-right {
+    width: 100%;
+  }
+
+  .page2-left h2 {
+    font-size: 1.7rem;
+    line-height: 1.25;
+  }
+
+  .page2-right p {
+    font-size: 1rem;
+    line-height: 1.55;
+  }
+
+  .page2-right button {
+    float: none;
+  }
+
+  .page3 {
+    padding: 5.5rem 4.5vw 3.5rem;
+  }
+
+  .page3 h1 {
+    font-size: 3.1rem;
+  }
+
+  .page3-part1 {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .page3-part1 img,
+  .page3-part1 video {
+    width: 100%;
+    height: auto;
+    margin-top: 0;
+    border-radius: 1.25rem;
+  }
+
+  .page3-part1 img {
+    aspect-ratio: 4 / 5;
+  }
+
+  .page3-part1 video {
+    aspect-ratio: 16 / 10;
+  }
+
+  .page4 {
+    padding: 5.5rem 4.5vw 4rem;
+  }
+
+  .textdiv {
+    height: 7.5rem;
+  }
+
+  .textdiv h1 {
+    font-size: 2rem;
+    line-height: 1.9;
+  }
+
+  .elem img:nth-child(1),
+  .elem img:nth-child(3) {
+    width: 6rem;
+  }
+
+  .elem img:nth-child(1){
+    top: -30;
+  }
+
+  .elem img:nth-child(3){
+    bottom: -30;
+  }
+
+ 
+
+  .page5 {
+    padding: 5.5rem 4.5vw;
+  }
+
+  .page5 h1 {
+    font-size: 2.35rem;
+  }
+
+  .box {
+    gap: 1.25rem;
+    padding: 1.8rem 0;
+  }
+
+  .box h3 {
+    font-size: 1.45rem;
+  }
+
+  .box h4 {
+    font-size: 1rem;
+  }
+
+  .footer {
+    min-height: auto;
+    margin-top: 5rem;
+    padding: 5.5rem 4.5vw 2.5rem;
+  }
+
+  .footerabout {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 2.5rem;
+  }
+
+  .footerabout h2 {
+    width: 100%;
+    font-size: 2rem;
+    line-height: 1.1;
+  }
+
+  .footerabout img {
+    width: 11rem;
+  }
+
+  .footer-grid {
+    padding: 2rem 0;
+  }
+
+  .footer-col p,
+  .footer-col a {
+    width: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  nav {
+    padding-inline: 4vw;
+  }
+
+  nav img {
+    height: 1.7rem;
+  }
+
+  #nav-menu {
+    gap: 0.25rem;
+    font-size: 0.62rem;
+  }
+
+  #nav-menu h4 {
+    padding: 0.15rem 0.25rem;
+    letter-spacing: 0;
+  }
+
+  .nav-shape {
+    height: 0.95rem;
+    width: 0.95rem;
+  }
+
+  .page1 h1 {
+    font-size: 2.45rem;
+  }
+
+  .page1 h2 {
+    font-size: 1.35rem;
+  }
+
+  .page2 h1,
+  .page3 h1,
+  .page5 h1 {
+    font-size: 2rem;
+  }
+
+  .page2-left h2 {
+    font-size: 1.35rem;
+  }
+
+  .page4 {
+    padding-inline: 3.5vw;
+  }
+
+  .textdiv {
+    height: 6.2rem;
+  }
+
+  .textdiv h1 {
+    font-size: 1.55rem;
+    line-height: 2;
+  }
+
+  .elem img:nth-child(1),
+  .elem img:nth-child(3) {
+    width: 6.5rem;
+  }
+
+  .box h3 {
+    font-size: 1.1rem;
+  }
+
+  .box h4 {
+    font-size: 0.85rem;
+  }
+
+  .footer-tag {
+    letter-spacing: 0.16rem;
+  }
+
+  .footerabout h2 {
+    font-size: 1.65rem;
   }
 }

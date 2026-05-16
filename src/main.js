@@ -40,14 +40,25 @@ document.addEventListener("mousemove", (dets) => {
 function expandCursorCard() {
   if (!cursor) return;
 
-  gsap.to(cursor, {
-    width: "20rem",
-    height: "30rem",
-    borderRadius: "50px",
-    backgroundColor: "transparent",
-    duration: 0.4,
-    ease: "power3.out",
-  });
+  if (window.innerWidth <= 768 ){
+    gsap.to(cursor, {
+      width: "12rem",
+      height: "10rem",
+      borderRadius: "20px",
+      backgroundColor: "transparent",
+      duration: 0.4,
+      ease: "power3.out",
+    });
+  } else {
+    gsap.to(cursor, {
+      width: "20rem",
+      height: "30rem",
+      borderRadius: "20px",
+      backgroundColor: "transparent",
+      duration: 0.4,
+      ease: "power3.out",
+    });
+  }
 }
 
 function resetCursorCard() {
@@ -92,12 +103,16 @@ loadTl.from(".page1 h1", {
   ease: "power3.out",
 });
 
-loadTl.from(".page1 h2", {
-  x: 220,
-  opacity: 0,
-  duration: 1.1,
-  ease: "power3.out",
-}, "-=0.6");
+loadTl.from(
+  ".page1 h2",
+  {
+    x: 220,
+    opacity: 0,
+    duration: 1.1,
+    ease: "power3.out",
+  },
+  "-=0.6",
+);
 
 function setLightTheme() {
   gsap.to(" .page2, .page3", {
@@ -200,21 +215,29 @@ footerTl.from(".footer-top > *", {
   ease: "power3.out",
 });
 
-footerTl.from(".footer-col", {
-  y: 70,
-  opacity: 0,
-  duration: 0.8,
-  stagger: 0.14,
-  ease: "power3.out",
-}, "-=0.45");
+footerTl.from(
+  ".footer-col",
+  {
+    y: 70,
+    opacity: 0,
+    duration: 0.8,
+    stagger: 0.14,
+    ease: "power3.out",
+  },
+  "-=0.45",
+);
 
-footerTl.from(".footer-bottom span", {
-  y: 30,
-  opacity: 0,
-  duration: 0.6,
-  stagger: 0.1,
-  ease: "power2.out",
-}, "-=0.35");
+footerTl.from(
+  ".footer-bottom span",
+  {
+    y: 30,
+    opacity: 0,
+    duration: 0.6,
+    stagger: 0.1,
+    ease: "power2.out",
+  },
+  "-=0.35",
+);
 
 gsap.to(".footer-glow-left", {
   x: 50,
